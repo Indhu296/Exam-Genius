@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block title %}{{ code }}{% endblock %}
+{% block content %}<section class="auth-wrap auth-single"><div class="auth-card error-card"><span class="eyebrow">EXAM GENIUS · {{ code }}</span><h2>Something didn’t go as expected.</h2><p class="muted">{{ message }}</p><a class="button button-block" href="{% if current_user %}{{ url_for('dashboard') }}{% else %}{{ url_for('index') }}{% endif %}">Back to safety</a></div></section>{% endblock %}
