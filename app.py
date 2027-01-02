@@ -10,7 +10,7 @@ from flask import Flask, abort, flash, g, redirect, render_template, request, se
 from werkzeug.security import check_password_hash, generate_password_hash
 
 from database import get_db, init_app, init_db
-from generator import generate_questions
+from question_bank import generate_questions
 
 
 DEFAULT_SUBJECTS = ("Mathematics", "Science", "Computer Science", "History")
